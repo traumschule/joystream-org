@@ -51,70 +51,7 @@ const Exchanges = ({ t }) => {
             exchangeDescription={t('token.exchanges.gateio.description')}
             exchangeLink="https://www.gate.io/trade/JOYSTREAM_USDT"
             t={t}
-          />
-          <ExchangeSection
-            exchangeIcon={MEXC}
-            exchangeName={t('token.exchanges.mexc.name')}
-            exchangeDescription={t('token.exchanges.mexc.description')}
-            exchangeLink="https://www.mexc.com/exchange/JOYSTREAM_USDT?_from=market"
-            t={t}
-          />
-          <ExchangeSection
-            exchangeIcon={Bitmart}
-            exchangeName={t('token.exchanges.bitmart.name')}
-            exchangeDescription={t('token.exchanges.bitmart.description')}
-            exchangeLink="https://www.bitmart.com/trade/en-US?symbol=JOY_USDT&layout=pro"
-            t={t}
-          />
-          <ExchangeSection
-            exchangeIcon={XT}
-            exchangeName={t('token.exchanges.xt.name')}
-            exchangeDescription={t('token.exchanges.xt.description')}
-            exchangeLink="https://www.xt.com/en/trade/joy_usdt"
-            t={t}
-          />
-          <ExchangeSection
-            exchangeIcon={Biconomy}
-            exchangeName={t('token.exchanges.biconomy.name')}
-            exchangeDescription={t('token.exchanges.biconomy.description')}
-            exchangeLink="https://www.biconomy.com/exchange/JOY_USDT"
-            t={t}
-          />
-          <ExchangeSection
-            exchangeIcon={CoinEx}
-            exchangeName={t('token.exchanges.coinex.name')}
-            exchangeDescription={t('token.exchanges.coinex.description')}
-            exchangeLink="https://www.coinex.com/en/exchange/joy-usdt"
-            t={t}
-          />
-          <ExchangeSection
-            exchangeIcon={ChangeNow}
-            exchangeName={t('token.exchanges.changenow.name')}
-            exchangeDescription={t('token.exchanges.changenow.description')}
-            exchangeLink="https://changenow.io/exchange?from=usdterc20&to=joy&fiatMode=true&amount=50"
-            t={t}
-          />
-          <ExchangeSection
-            exchangeIcon={StealthEX}
-            exchangeName={t('token.exchanges.stealthex.name')}
-            exchangeDescription={t('token.exchanges.stealthex.description')}
-            exchangeLink="https://stealthex.io/?amount=50&from=usdterc20&to=joy"
-            t={t}
-          />
-          <ExchangeSection
-            exchangeIcon={SimpleSwap}
-            exchangeName={t('token.exchanges.simpleswap.name')}
-            exchangeDescription={t('token.exchanges.simpleswap.description')}
-            exchangeLink="https://simpleswap.io/exchange?from=usdterc20&to=joystream&amount=50&rate=floating"
-            t={t}
-          />
-          <ExchangeSection
-            exchangeIcon={CoinStore}
-            exchangeName={t('token.exchanges.coinstore.name')}
-            exchangeDescription={t('token.exchanges.coinstore.description')}
-            exchangeLink="https://www.coinstore.com/spot/JOYUSDT"
-            t={t}
-          />
+          />        
           <ExchangeSection
             exchangeIcon={Uniswap}
             exchangeName={t('token.exchanges.uniswap.name')}
